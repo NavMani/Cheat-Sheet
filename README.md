@@ -23,9 +23,7 @@ This project is designed to help developers quickly access commonly used code sn
 
 ## 🚀 Future Improvements
 
-* 🔍 Search functionality
 * 📋 Copy-to-clipboard feature
-* 🌙 Dark/Light mode toggle
 * 📱 Fully responsive design
 
 ## 📸 Preview
