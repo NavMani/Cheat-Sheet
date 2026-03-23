@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="prism.css">
+    <script src="prism.js"></script>
+</head>
+<body>
+    <div class="navbar">
+        <div class="buttons">
+            <button class="html">HTML</button>
+            <button class="css">CSS</button>
+            <button class="js">JavaScript</button>
+        </div>
+
+        <nav>
+        <span class="logo"><img src="copy.png" alt="Copy"></span>
+        <div class="class center"><h1>Cheat Sheet</h1></div>
+        
+    </nav>
+    </div>
+    
+    <div id="html" class="container-category">
+        <ol>
+            <li>HTML Boilerplate
+            <pre class="language-html"><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+    &lt;title&gt;Document&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    
+&lt;/body&gt;
+&lt;/html&gt; </code></pre>  
+</li>  
+            
+            <li>Headings
+            <pre><code class="language-markup">
+&lt;h1&gt;Heading 1&lt;/h1&gt;
+&lt;h2&gt;Heading 2&lt;/h2&gt;
+&lt;h3&gt;Heading 3&lt;/h3&gt;
+</code></pre>
+</li>
+
+            <li>Paragraph & Text Formatting
+<pre><code class="language-markup">
+&lt;p&gt;This is a paragraph&lt;/p&gt;
+&lt;b&gt;Bold&lt;/b&gt;
+&lt;i&gt;Italic&lt;/i&gt;
+&lt;u&gt;Underline&lt;/u&gt;
+</code></pre>
+</li>
+
+            <li>Links
+<pre><code class="language-markup">
+&lt;a href="https://google.com"&gt;Visit Google&lt;/a&gt;
+</code></pre>
+</li>
+
+            <li>Images
+<pre><code class="language-markup">
+&lt;img src="image.jpg" alt="Description"&gt;
+</code></pre>
+</li>
+
+            <li>Lists
+<pre><code class="language-markup">
+&lt;ul&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+  &lt;li&gt;Item 1&lt;/li&gt;
+&lt;/ol&gt;
+</code></pre>
+</li>
+
+
+<li>Forms
+<pre><code class="language-markup">
+&lt;form&gt;
+  &lt;input type="text" placeholder="Enter name"&gt;
+  &lt;button&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+</code></pre>
+</li>   
+            
+            
+
+            <li>Input Types
+<pre><code class="language-markup">
+&lt;input type="text"&gt;
+&lt;input type="email"&gt;
+&lt;input type="password"&gt;
+&lt;input type="checkbox"&gt;
+&lt;input type="radio"&gt;
+</code></pre>
+</li>
+
+            <li>Table
+<pre><code class="language-markup">
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Name&lt;/th&gt;
+    &lt;th&gt;Age&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;John&lt;/td&gt;
+    &lt;td&gt;20&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+</code></pre>
+</li>
+
+            <li>Semantic Tags
+<pre><code class="language-markup">
+&lt;header&gt;&lt;/header&gt;
+&lt;nav&gt;&lt;/nav&gt;
+&lt;section&gt;&lt;/section&gt;
+&lt;article&gt;&lt;/article&gt;
+&lt;footer&gt;&lt;/footer&gt;
+</code></pre>
+</li>
+
+            
+            
+        </ol>
+    </div>
+
+    <div id="css" class="container-category" style="display:none;">
+    <ol>
+        <li>Selectors
+        <pre><code class="language-css">
+.class { color: red; }
+#id { font-size: 20px; }
+        </code></pre>
+        </li>
+
+        <li>Box Model
+        <pre><code class="language-css">
+div {
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+}
+        </code></pre>
+        </li>
+
+        <li>Flexbox
+        <pre><code class="language-css">
+display: flex;
+justify-content: center;
+align-items: center;
+        </code></pre>
+        </li>
+
+        <li>Center Content
+<pre><code class="language-css">
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+</code></pre>
+</li>
+
+<li>Grid Layout
+<pre><code class="language-css">
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 10px;
+</code></pre>
+</li>
+
+<li>Gradient Background
+<pre><code class="language-css">
+background: linear-gradient(135deg, #1e3c72, #2a5298);
+</code></pre>
+</li>
+
+<li>Box Shadow
+<pre><code class="language-css">
+box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+</code></pre>
+</li>
+
+<li>Hover Effect
+<pre><code class="language-css">
+button:hover {
+  transform: scale(1.1);
+  transition: 0.3s;
+}
+</code></pre>
+</li>
+
+<li>Media Query
+<pre><code class="language-css">
+@media (max-width: 600px) {
+  body {
+    background: red;
+  }
+}
+</code></pre>
+</li>
+    </ol>
+</div>
+
+<div id="js" class="container-category" style="display:none;">
+    <ol>
+        <li>Variables
+        <pre><code class="language-js">
+let x = 10;
+const name = "Sir";
+        </code></pre>
+        </li>
+
+        <li>Functions
+        <pre><code class="language-js">
+function greet() {
+  console.log("Hello Sir");
+}
+        </code></pre>
+        </li>
+
+        <li>DOM Selection
+        <pre><code class="language-js">
+document.getElementById("id");
+document.querySelector(".class");
+        </code></pre>
+        </li>
+
+        <li>Event Listener
+<pre><code class="language-js">
+button.addEventListener("click", () => {
+  alert("Clicked!");
+});
+</code></pre>
+</li>
+
+<li>setTimeout
+<pre><code class="language-js">
+setTimeout(() => {
+  console.log("Hello after 2 seconds");
+}, 2000);
+</code></pre>
+</li>
+
+<li>For Loop
+<pre><code class="language-js">
+for(let i = 0; i < 5; i++) {
+  console.log(i);
+}
+</code></pre>
+</li>
+
+<li>Local Storage
+<pre><code class="language-js">
+localStorage.setItem("name", "Sir");
+let data = localStorage.getItem("name");
+</code></pre>
+</li>
+
+<li>Fetch API
+<pre><code class="language-js">
+fetch("https://api.example.com")
+  .then(res => res.json())
+  .then(data => console.log(data));
+</code></pre>
+</li>
+    </ol>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html> 
